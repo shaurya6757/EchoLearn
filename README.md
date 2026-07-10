@@ -42,7 +42,7 @@ cd <repo-name>
 ### 2. Backend setup
 ```powershell
 cd backend
-pip install -r requirements.txt   # create this file with `pip freeze > requirements.txt` if it doesn't exist yet
+pip install -r requirements.txt   
 ```
 
 Create `backend/.env`:
