@@ -64,7 +64,6 @@ Meeting Analyst/
 
 - **PDF text wrapping**: `_safe_wrap_lines` / `_print_safe` were introduced to pre-measure text width and prevent overflow off the page edge; some recent revisions simplified `_print_safe` back to relying on fpdf's native `multi_cell` wrapping — verify this still handles long unbroken tokens (URLs, code) safely before relying on it.
 - **Duplicate delete route**: `@app.delete("/api/files/{filename}")` was defined twice in earlier versions — only the first registered route is actually used by FastAPI; confirm this has been cleaned up to a single definition.
-- **Hardcoded Windows path**: `get_zoom_folder_path()` returns a literal `C:\Users\...` path — fine for local single-machine use, but not portable.
 - **Threading**: the background watcher thread starts at import time, so `uvicorn --reload` restarts will spin up a new thread each time.
 
 ## Notes
