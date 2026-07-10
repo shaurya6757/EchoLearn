@@ -1,0 +1,15 @@
+# Backend
+backend/__pycache__/
+backend/node_modules/
+backend/storage/
+backend/.env
+*.pyc
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# General
+.DS_Store
+*.log
